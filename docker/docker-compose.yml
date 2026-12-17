@@ -1,0 +1,22 @@
+# Intentionally vulnerable practice apps. These are well-known training targets.
+# Every port is bound to 127.0.0.1 so only YOUR machine can reach them.
+# Never expose these to your network or the internet.
+#
+#   Start:  docker compose up -d
+#   Stop:   docker compose down
+
+services:
+  juice-shop:
+    # OWASP Juice Shop: a modern web app with 100+ challenges and a built-in scoreboard
+    image: bkimminich/juice-shop
+    ports:
+      - "127.0.0.1:3000:3000"
+    restart: "no"
+
+  dvwa:
+    # Damn Vulnerable Web App: classic PHP vulns with low/medium/high difficulty
+    # Login: admin / password, then click "Create / Reset Database"
+    image: vulnerables/web-dvwa
+    ports:
+      - "127.0.0.1:8080:80"
+    restart: "no"

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+
+# Big wordlists & captures: keep them out of the repo
+rockyou.txt
+*.pcap
+*.pcapng
+
+# Secrets, just in case
+.env
+*.key
